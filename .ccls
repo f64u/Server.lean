@@ -1,0 +1,8 @@
+clang
+%h
+%c
+-std=c11
+-isystem/usr/local/include
+-isystem/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include
+-I/Users/fadyadal/.elan/toolchains/leanprover--lean4---v4.24.0-rc1/include
+-fPIC
